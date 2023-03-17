@@ -1,4 +1,4 @@
-//[Schulverwaltung_Gruppe1](index.md)
+[Schulverwaltung_Gruppe1](index.md)
 
 # Schulverwaltung_Gruppe1
 
